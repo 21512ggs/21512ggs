@@ -26,3 +26,37 @@
 下一步将继续处理 FSMC 和 SDIO 周边的布线冲突，并复核全板连通性。
 
 [查看嘉立创复刻项目与布线记录](https://github.com/21512ggs/GD32F103-IoT-Board-EasyEDA-Pro)
+
+## 03 · USB 2.0 转百兆以太网适配器｜RTL8152B
+
+**双层 PCB 硬件设计 · OrCAD / Allegro 与嘉立创 EDA 重绘 · 待打板联调**
+
+从 USB 2.0 差分链路、RTL8152B 控制器到集成磁性器件的 RJ45 接口，整理原版双层 PCB 的设计过程，并记录迁移时的网络复核、DRC 和槽孔制造文件问题。两个版本分别展示，尚未进行实板测速。
+
+[查看 USB 转网卡](https://github.com/21512ggs/USB2-Ethernet-RTL8152B)
+
+## 04 · 君正 X2000 嵌入式扩展主板
+
+**16 页原理图 · OrCAD / Allegro · PCB 布线状态待核对**
+
+围绕 X2000 核心板设计扩展接口，梳理千兆 RGMII 以太网、USB Hub、双 Lane MIPI DSI、Wi-Fi/蓝牙、4G、RS-232/RS-485 和存储等模块。公开展示系统信号链与设计复盘，不将核心板样板或未核实的布局当成自己的成品。
+
+[查看 X2000 扩展主板](https://github.com/21512ggs/X2000-Expansion-Motherboard)
+
+## 05 · USB 2.0 四口扩展坞｜SL2.1A
+
+**嘉立创 EDA · 原理图及 PCB 布局 · 布线待完成**
+
+使用一个 Type-C 上行口和四个 Type-A 下行口，练习 Hub 数据链路、差分配对和供电方案。记录下游 VBUS 供电及晶体信号的差分规则复查。
+
+[查看 USB Hub 项目](https://github.com/21512ggs/USB-Hub-SL2.1A)
+
+## 06 · 51 单片机核心板｜STC89C52RC
+
+**嘉立创 EDA · 双层 PCB 学习设计 · 未实测**
+
+从 Type-C 供电、晶振、复位、IO 上拉和串口扩展入手，完成核心板的原理图和双层 PCB 绘制，保留阶段性布线图和开关连接的复查记录。
+
+[查看 51 单片机核心板](https://github.com/21512ggs/STC89C52-Core-Board)
+
+以上四个新增仓库仅公开项目介绍和展示图；完整工程文件、制造资料及内部复盘记录保留在本地。
